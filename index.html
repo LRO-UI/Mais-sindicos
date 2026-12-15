@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Síndico Profissional em BH | Mais Síndicos Profissionais</title>
+<meta name="description" content="Síndico profissional e administração de condomínios em BH, com prestação de contas clara e atendimento próximo. Fale com o time no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-950:#06152b; --navy-900:#0a2142; --navy-800:#0e2d5a; --navy-700:#133b75;
+  --blue:#1f6fd6; --cyan:#12b3f0; --cyan-soft:#e6f6fe;
+  --olive:#737B5C; --olive-dark:#5f674a; --olive-light:#8a926f; --wa:#25D366; --wa-dark:#1ebe5a;
+  --ink:#0d1b30; --muted:#51607a; --line:#dbe4f0; --bg:#f4f8fc; --white:#fff;
+  --radius:20px; --shadow:0 24px 60px -24px rgba(8,30,66,.35);
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+h1,h2,h3,h4,summary,.btn,.chip span{text-wrap:balance}
+p,li,blockquote,label,small{text-wrap:pretty}
+.wrap{width:min(var(--wrap),100% - 36px);margin-inline:auto}
+section{position:relative;overflow-x:clip}
+h1{font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.12;font-weight:600;letter-spacing:-.02em}
+h2{font-size:clamp(1.75rem,3.3vw,2.75rem);line-height:1.15;font-weight:600;letter-spacing:-.015em}
+h3{font-size:1.15rem;line-height:1.3;font-weight:600}
+h1,h2,h3{text-align:center}
+/* mobile: textos fora de cards centralizados */
+.hero .lead{margin-inline:auto;text-align:center}.checks li{justify-content:center;text-align:center}.checks{justify-items:center}
+.video-sec .txt p,.stat .src,.sub,.person p{text-align:center}
+.stat{justify-items:center}.person{justify-items:center}.person p{margin-inline:auto}
+footer .wrap{align-items:center;text-align:center}footer p{justify-content:center}
+.hero .tag{justify-content:center}.hero .tag::before{display:none}
+.eyebrow-line{display:block;margin-inline:auto;width:48px;height:4px;border-radius:4px;background:var(--cyan);margin-bottom:20px}
+.ph{background:rgba(115,123,92,.18);border:1px dashed var(--olive);border-radius:6px;padding:0 6px;font-weight:500}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 26px;border-radius:999px;background:var(--wa);color:#fff;font:600 1rem/1.2 'Poppins',sans-serif;text-decoration:none;border:0;cursor:pointer;box-shadow:0 14px 30px -12px rgba(37,211,102,.8);transition:transform .25s,background .25s,box-shadow .25s;position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn:hover{background:var(--wa-dark);transform:translateY(-3px);box-shadow:0 20px 34px -12px rgba(37,211,102,1)}
+.btn:hover::after{transform:translateX(120%)}
+.btn:focus-visible,summary:focus-visible,.chip input:focus-visible+span,input:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.btn svg{width:22px;height:22px;flex:none;transition:transform .25s}
+.btn:hover svg{transform:scale(1.15) rotate(-6deg)}
+.btn.sm{padding:11px 22px;font-size:.88rem;width:auto}
+.btn.ghost{background:transparent;border:2px solid var(--olive);color:var(--olive-dark);box-shadow:none}
+.btn.ghost:hover{background:var(--olive);color:#fff}
+
+/* HEADER */
+.header{position:fixed;inset:0 0 auto 0;z-index:50;padding:14px 0;transition:background .3s,padding .3s,box-shadow .3s}
+.header .wrap{display:flex;align-items:center;justify-content:space-between}
+.header .btn{display:none}
+.header img{height:38px;width:auto;transition:height .3s}
+.header.solid{background:rgba(6,21,43,.88);backdrop-filter:blur(14px);padding:8px 0;box-shadow:0 10px 30px -15px rgba(0,0,0,.5)}
+.header.solid img{height:34px}
+
+/* HERO */
+.hero{background:var(--navy-950);color:#fff;min-height:100svh;display:flex;align-items:center;padding:104px 0 96px;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:-12% 0;z-index:-2}
+.hero-bg .img{height:100%;border-radius:0;justify-content:flex-start;align-items:flex-end;text-align:right;padding:110px 24px 24px;opacity:.9}
+.hero-bg .img svg{display:none}.hero-bg .img small{margin-left:auto;font-size:.68rem;opacity:.55}.hero-bg .img b{margin-left:auto;opacity:.55}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(6,21,43,.96) 0%,rgba(8,28,58,.92) 60%,rgba(10,33,66,.8) 100%),
+  radial-gradient(60% 70% at 85% 30%,rgba(18,179,240,.25),transparent 70%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:90px;background:#fff;clip-path:ellipse(60% 100% at 50% 100%);z-index:1}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+.hero h1{margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--cyan)}
+.hero .lead{font-size:1.02rem;color:#c9d8ee;max-width:520px;margin-bottom:14px}
+.hero .tag{font-weight:600;color:#fff;font-size:1.1rem;margin-bottom:28px;display:flex;align-items:center;gap:12px}
+.hero .tag::before{content:"";width:34px;height:3px;background:var(--cyan);border-radius:3px}
+.checks{list-style:none;display:grid;gap:12px;margin-bottom:30px}
+.checks li{display:flex;gap:12px;align-items:flex-start;color:#e8f0fb}
+.checks svg{flex:none;width:24px;height:24px;margin-top:1px;color:#fff;background:var(--cyan);border-radius:50%;padding:5px}
+
+/* MARQUEE */
+.marquee{display:grid;grid-template-columns:1fr 1fr;gap:12px;height:380px;-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent)}
+.mcol{overflow:hidden}
+.mtrack{display:flex;flex-direction:column;gap:12px;animation:up 38s linear infinite;will-change:transform}
+.mcol.down .mtrack{animation-name:down;animation-duration:44s}
+.marquee:hover .mtrack,.marquee:active .mtrack{animation-play-state:paused}
+@keyframes up{to{transform:translateY(-50%)}}
+@keyframes down{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+.mtrack .img{border-radius:18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.14)}
+.r34{aspect-ratio:3/4}.r11{aspect-ratio:1/1}.r45{aspect-ratio:4/5}.r43{aspect-ratio:4/3}
+
+/* IMAGE PLACEHOLDER */
+.img{position:relative;overflow:hidden;background:
+  repeating-linear-gradient(135deg,rgba(255,255,255,.04) 0 14px,transparent 14px 28px),
+  linear-gradient(145deg,var(--navy-700),var(--blue) 60%,#2a86e6);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:22px;color:#fff}
+.img svg{width:34px;height:34px;opacity:.75}
+.img b{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan-soft);font-weight:600}
+.img small{font-size:.76rem;line-height:1.45;color:rgba(255,255,255,.82);max-width:240px}
+.img.light{background:repeating-linear-gradient(135deg,rgba(14,45,90,.05) 0 14px,transparent 14px 28px),linear-gradient(145deg,#e3edf9,#cfe0f3);color:var(--navy-800)}
+.img.light b{color:var(--blue)}.img.light small{color:var(--muted)}
+
+/* REVEAL */
+[data-reveal]{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+[data-reveal=zoom]{transform:scale(.92)}
+[data-reveal].in{opacity:1;transform:none}
+[data-parallax]{will-change:transform}
+
+section.pad{padding:72px 0}
+.center{text-align:center}.cta-row{margin-top:40px;display:flex;justify-content:center}
+
+/* VIDEO */
+.video-sec{background:var(--bg);padding-top:96px}
+.video-sec .wrap{display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
+.video{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);cursor:pointer;background:var(--navy-900)}
+.video .img{position:absolute;inset:0;border-radius:0;justify-content:flex-start;align-items:flex-start;text-align:left;padding:18px}.video .img small{max-width:360px}
+.video .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}.video:hover .poster{transform:scale(1.04)}
+.video::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,21,43,.1),rgba(6,21,43,.35));pointer-events:none}
+.video .play{z-index:2}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 0 0 12px rgba(37,211,102,.3);transition:transform .3s;animation:pulse 2.4s infinite}
+.video:hover .play{transform:scale(1.1)}
+.play svg{width:26px;height:26px;color:#fff;margin-left:4px;opacity:1}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}100%{box-shadow:0 0 0 30px rgba(37,211,102,0)}}
+.video-sec .txt p{margin-top:18px;color:var(--muted);font-size:1.02rem}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0}
+
+/* DORES */
+.dores{background:#fff;overflow:hidden}
+.stat{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;margin-bottom:52px}
+.houses{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;width:min(300px,100%)}
+.houses svg{width:100%;height:auto;color:#c5d3e6;transition:transform .6s,color .6s}
+.houses svg.on{color:var(--cyan);filter:drop-shadow(0 12px 18px rgba(18,179,240,.45))}
+.stat h2 b{color:var(--blue);font-weight:700}
+.stat .src{display:block;margin-top:12px;color:var(--muted);font-size:.9rem}
+.sub{font-size:1.2rem;font-weight:500;margin-bottom:28px;color:var(--navy-800)}
+.cards3{display:grid;grid-template-columns:1fr;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;transition:transform .35s,box-shadow .35s,border-color .35s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:transparent}
+.card .ico{width:60px;height:60px;border-radius:16px;background:var(--cyan-soft);color:var(--blue);display:grid;place-items:center;margin-bottom:22px;transition:background .3s,color .3s}
+.card:hover .ico{background:var(--blue);color:#fff}
+.card .ico svg{width:30px;height:30px}
+.card p{color:var(--muted)}
+.card h3{margin-bottom:10px}
+.card strong{color:var(--navy-800);font-weight:600}
+
+/* SERVIÇOS */
+.servicos{background:var(--navy-950);color:#fff;overflow:hidden;isolation:isolate}
+.servicos::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 60% at 10% 0%,rgba(31,111,214,.45),transparent 70%),radial-gradient(40% 50% at 100% 100%,rgba(18,179,240,.2),transparent 70%)}
+.servicos h2{max-width:760px;margin-inline:auto}
+.grid4{display:grid;grid-template-columns:1fr;gap:18px;margin-top:40px}
+.scard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);overflow:hidden;backdrop-filter:blur(10px);transition:transform .4s,background .4s,border-color .4s}
+.scard:hover{transform:translateY(-10px);background:rgba(255,255,255,.11);border-color:var(--cyan)}
+.scard .img{aspect-ratio:4/3;border-radius:0}
+.scard .photo{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}.scard:hover .photo{transform:scale(1.05)}
+.scard .imgwrap{overflow:hidden}
+.scard .body{padding:26px 24px 30px}
+.scard .num{font-size:.8rem;font-weight:600;color:var(--cyan);letter-spacing:.15em;margin-bottom:10px;display:block}
+.scard p{color:#c3d3ea;font-size:.98rem}
+.scard h3{margin-bottom:10px}
+
+/* TRANSPARÊNCIA */
+.transp{background:var(--bg);overflow:hidden}
+.transp .head{max-width:760px;margin:0 auto 40px}
+.transp .card{padding-top:40px}
+.transp .card::before{content:"";position:absolute;left:0;top:0;height:5px;width:0;background:linear-gradient(90deg,var(--cyan),var(--blue));transition:width .6s}
+.transp .card:hover::before,.transp .card.in::before{width:100%}
+
+/* PASSOS */
+.passos{background:#fff;overflow:hidden}
+.steps{position:relative;display:grid;grid-template-columns:1fr;gap:28px;margin-top:44px}
+.steps::before,.steps .prog{display:none}
+.steps::before{content:"";position:absolute;left:8%;right:8%;top:38px;height:3px;background:var(--line)}
+.steps .prog{position:absolute;left:8%;top:38px;height:3px;width:0;background:linear-gradient(90deg,var(--cyan),var(--blue));transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.steps.in .prog{width:84%}
+.step{position:relative;text-align:center;padding:0 10px}
+.step .n{width:78px;height:78px;border-radius:50%;margin:0 auto 26px;background:var(--navy-800);color:#fff;font-size:1.7rem;font-weight:600;display:grid;place-items:center;border:6px solid #fff;box-shadow:0 0 0 3px var(--cyan),var(--shadow);position:relative;z-index:1}
+.step .box .photo{display:block;width:calc(100% + 48px);max-width:none;margin:0 -24px 24px;aspect-ratio:4/3;object-fit:cover}
+.step .box .img{aspect-ratio:4/3;margin:0 -24px 24px;border-radius:0;padding:16px}.step .box .img small{font-size:.7rem}.step p{color:var(--muted);max-width:300px;margin-inline:auto}
+.step h3{margin-bottom:8px;font-size:1.25rem}
+.step .box{background:var(--bg);border-radius:var(--radius);padding:0 24px 30px;height:100%;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.step:hover .box{transform:translateY(-6px);box-shadow:var(--shadow)}
+
+/* AUTORIDADE */
+.auth{background:linear-gradient(180deg,var(--navy-900),var(--navy-950));color:#fff;overflow:hidden;isolation:isolate}
+.auth-grid{display:grid;grid-template-columns:1fr;gap:44px;align-items:center}
+.auth h2{margin-bottom:28px}
+.since{display:flex;gap:20px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:18px 20px;margin-bottom:28px;flex-direction:column;align-items:flex-start;gap:14px}
+.since img{height:46px;width:auto;flex:none}
+.since p{color:#d4e1f4}
+.person{display:grid;grid-template-columns:1fr;justify-items:start;gap:18px;align-items:center}
+.person .img{aspect-ratio:1;border-radius:50%;padding:10px;width:140px}
+.person .img small{font-size:.62rem}.person .img b{font-size:.62rem}.person .img svg{width:22px;height:22px}
+.person .avatar{width:140px;height:140px;border-radius:50%;object-fit:cover;object-position:center 20%;border:4px solid rgba(255,255,255,.25);box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+.person p{color:#d4e1f4;font-size:1.05rem}
+.auth-photo{position:relative}
+.auth-photo .team{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+.auth-photo .img{aspect-ratio:4/5;border-radius:28px;box-shadow:var(--shadow)}
+.result{margin-top:72px}
+.result h3{font-size:1.5rem;margin-bottom:30px;text-align:center}
+.slider{position:relative}
+.track{display:flex;gap:16px;scroll-padding:0 4px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:10px 4px 30px}
+.track::-webkit-scrollbar{display:none}
+.tcard{flex:0 0 100%;scroll-snap-stop:always;scroll-snap-align:start;background:#fff;color:var(--ink);border-radius:var(--radius);padding:26px 22px;box-shadow:0 20px 40px -22px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:18px}
+.stars{display:flex;gap:4px;color:#f5b301}.stars svg{width:20px;height:20px}
+.tcard blockquote{color:var(--muted);flex:1}
+.tcard cite{font-style:normal;font-weight:600;color:var(--navy-800);display:flex;align-items:center;gap:12px}
+.tcard cite i{width:42px;height:42px;border-radius:50%;background:var(--blue);color:#fff;font-style:normal;display:grid;place-items:center;font-size:.95rem}
+.arrows{display:flex;gap:12px;justify-content:center;margin-top:6px}
+.arrows button{width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .25s,border-color .25s}
+.arrows button:hover{background:var(--wa);border-color:var(--wa)}
+.arrows svg{width:20px;height:20px}
+
+/* FORM + FAQ */
+.contato{background:var(--bg);overflow:hidden}
+.contato-grid{display:grid;grid-template-columns:1fr;gap:48px;align-items:start}
+.formcard{background:#fff;border-radius:24px;padding:30px 20px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.formcard h2{font-size:clamp(1.6rem,2.6vw,2.2rem);margin-bottom:28px}
+.field{margin-bottom:18px}
+.field label,.legend{display:block;font-weight:500;font-size:.92rem;color:var(--navy-800);margin-bottom:8px}
+.field input[type=text],.field input[type=tel],.field input[type=number]{width:100%;padding:15px 18px;border-radius:14px;border:1.5px solid var(--line);font:400 1rem 'Poppins',sans-serif;background:#f9fbfe;color:var(--ink);transition:border-color .25s,box-shadow .25s,background .25s}
+.field input:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px rgba(31,111,214,.15);background:#fff}
+.field.err input{border-color:#d33}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chip span{display:block;padding:12px 18px;border:1.5px solid var(--line);border-radius:999px;font-size:.9rem;font-weight:500;color:var(--muted);transition:all .25s;background:#f9fbfe}
+.chip input:checked+span{background:var(--navy-800);border-color:var(--navy-800);color:#fff}
+.chip:hover span{border-color:var(--blue)}
+.privacy{font-size:.84rem;color:var(--muted);margin:6px 0 24px;display:flex;gap:8px;align-items:flex-start}
+.privacy svg{width:16px;height:16px;flex:none;margin-top:4px;color:var(--olive)}
+.btns{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+.btns .or{color:var(--muted);font-weight:500;text-align:center}
+.faq h2{margin-bottom:24px}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;margin-bottom:14px;overflow:hidden;transition:box-shadow .3s,border-color .3s}
+details[open]{box-shadow:var(--shadow);border-color:transparent}
+summary{list-style:none;cursor:pointer;padding:20px 20px;font-weight:600;font-size:1rem;display:flex;gap:16px;justify-content:space-between;align-items:center;color:var(--navy-800)}
+summary::-webkit-details-marker{display:none}
+summary svg{width:22px;height:22px;flex:none;color:var(--blue);transition:transform .35s}
+details[open] summary svg{transform:rotate(180deg)}
+details p{padding:0 20px 22px;color:var(--muted)}
+.addr{display:flex;align-items:center;gap:12px;margin-top:30px;color:var(--navy-800);font-weight:500}
+.addr svg{width:26px;height:26px;color:var(--blue);flex:none}
+
+/* FOOTER */
+footer{background:var(--navy-950);color:#c3d3ea;padding:44px 0 calc(100px + env(safe-area-inset-bottom))}
+footer .wrap{display:flex;flex-direction:column;gap:20px;align-items:center}
+footer img{height:46px;width:auto}
+footer p{display:flex;gap:10px;align-items:flex-start}footer p svg{flex:none;margin-top:3px}
+footer svg{width:20px;height:20px;color:var(--cyan)}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:60;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:transform .25s}
+.fab:hover{transform:scale(1.1)}.fab svg{width:32px;height:32px;color:#fff}
+
+/* RESPONSIVE (mobile-first: base = celular; camadas crescentes) */
+@media(min-width:700px){
+  .hero h1,.video-sec h2,.stat h2,.auth h2,.formcard h2,.faq h2{text-align:left}
+  .video-sec .eyebrow-line{margin-inline:0}
+  .hero .tag{justify-content:flex-start}.hero .tag::before{display:block}
+  .hero .lead{margin-inline:0;text-align:left}.checks{justify-items:stretch}.checks li{justify-content:flex-start;text-align:left}
+  .video-sec .txt p,.stat .src,.sub,.person p{text-align:left}.person p{margin-inline:0}
+  .stat,.person{justify-items:stretch}
+  footer .wrap{text-align:left}footer p{justify-content:flex-start}
+  .wrap{width:min(var(--wrap),100% - 56px)}
+  .btn{width:auto;padding:16px 30px}
+  .header{padding:18px 0}.header img{height:44px}.header.solid{padding:10px 0}.header.solid img{height:38px}
+  .header .btn{display:inline-flex}
+  .hero{padding:120px 0 100px}
+  .marquee{height:460px;gap:18px}.mtrack{gap:18px}
+  section.pad{padding:90px 0}
+  .video-sec{padding-top:120px}
+  .play{width:88px;height:88px;margin:-44px 0 0 -44px}.play svg{width:32px;height:32px}
+  .video{border-radius:28px}.video .img{padding:28px}
+  .cta-row{margin-top:56px}
+  .grid4{grid-template-columns:1fr 1fr;gap:22px;margin-top:56px}
+  .card{padding:34px 30px}
+  .person{grid-template-columns:150px 1fr;justify-items:stretch;gap:24px}
+  .person .img{width:auto}.person .avatar{width:150px;height:150px}
+  .since{flex-direction:row;align-items:center;gap:20px;padding:22px 26px}
+  .tcard{flex-basis:calc((100% - 16px)/2);padding:32px 28px}
+  .track{gap:16px}
+  .formcard{padding:44px 40px;border-radius:28px}
+  .btns{flex-direction:row;flex-wrap:wrap;align-items:center}
+  summary{padding:22px 26px;font-size:1.05rem}details p{padding:0 26px 24px}
+  footer .wrap{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center}
+  footer{padding:56px 0}
+  .fab{right:22px;bottom:22px;width:62px;height:62px}
+  .stat{margin-bottom:72px}.result{margin-top:100px}
+}
+@media(min-width:900px){
+  .cards3{grid-template-columns:repeat(3,1fr);gap:24px}
+  .steps{grid-template-columns:repeat(3,1fr);margin-top:72px}
+  .steps::before{display:block}.steps .prog{display:block}
+  .tcard{flex-basis:calc((100% - 32px)/3)}
+}
+@media(min-width:1021px){
+  .wrap{width:min(var(--wrap),100% - 48px)}
+  .hero::before{background:linear-gradient(90deg,rgba(6,21,43,.97) 0%,rgba(8,28,58,.9) 45%,rgba(10,33,66,.6) 100%),radial-gradient(60% 70% at 85% 30%,rgba(18,179,240,.25),transparent 70%)}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:56px}
+  .hero .lead{font-size:1.1rem}
+  .marquee{height:min(78vh,680px)}
+  section.pad{padding:120px 0}
+  .video-sec{padding-top:150px}
+  .video-sec .wrap{grid-template-columns:1.25fr .75fr;gap:64px}
+  .video-sec .txt p{font-size:1.08rem;margin-top:22px}
+  .stat{grid-template-columns:auto 1fr;gap:56px}.houses{width:min(380px,100%)}
+  .grid4{grid-template-columns:repeat(4,1fr);margin-top:64px}
+  .transp .head{margin-bottom:64px}
+  .auth-grid{grid-template-columns:.9fr 1.1fr;gap:64px}
+  .contato-grid{grid-template-columns:1fr 1fr;gap:72px}
+  [data-reveal=left]{transform:translateX(-50px)}[data-reveal=right]{transform:translateX(50px)}
+  [data-reveal].in{transform:none}
+}
+/* hover só onde existe hover (evita "hover preso" no toque) */
+@media(hover:none){
+  .btn:hover,.card:hover,.scard:hover,.step:hover .box{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .mtrack,.play{animation:none}
+  [data-reveal]{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="i-house" viewBox="0 0 48 56" fill="currentColor"><path d="M24 2L4 14v40h40V14z" opacity=".95"/><g fill="#fff" opacity=".75"><rect x="12" y="20" width="8" height="8" rx="1"/><rect x="28" y="20" width="8" height="8" rx="1"/><rect x="12" y="34" width="8" height="8" rx="1"/><rect x="28" y="34" width="8" height="8" rx="1"/></g></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8.5" r="3"/><circle cx="17" cy="9.5" r="2.4"/><path d="M2.5 19c.6-3.3 2.9-5 5.5-5s4.9 1.7 5.5 5M15 14.5c2.6-.3 5 1 5.8 4.5"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-track" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+</svg>
+
+<header class="header" id="header">
+  <div class="wrap">
+    <a href="#topo" aria-label="Mais Síndicos Profissionais"><img src="assets/logo.png" alt="Mais Síndicos – Síndicos Profissionais" width="637" height="171"></a>
+    <a href="#proposta" class="btn sm js-cta"><svg><use href="#i-wa"/></svg>Quero falar com o time</a>
+  </div>
+</header>
+
+<main>
+<!-- BLOCO 1: TOPO -->
+<section class="hero" id="topo">
+  <div class="hero-bg" data-parallax="-0.15">
+    <div class="img" data-ph="HERO-BG · Skyline de Belo Horizonte" data-desc="Foto aérea ou skyline de prédios residenciais de BH ao entardecer, tom azulado, desfocada (será escurecida pelo overlay). 1920×1080, horizontal." data-light="0"></div>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <h1 data-reveal>Síndico profissional e administração de condomínios em BH, com contas claras e resposta rápida</h1>
+      <p class="lead" data-reveal style="--d:.1s">Para o síndico que cansou de fazer tudo sozinho e para o conselho que cansou de esperar resposta.</p>
+      <p class="tag" data-reveal style="--d:.2s">Gestão que você acompanha de perto.</p>
+      <ul class="checks" data-reveal style="--d:.3s">
+        <li><svg><use href="#i-check"/></svg>Síndico + administração + cobrança no mesmo time</li>
+        <li><svg><use href="#i-check"/></svg>Prestação de contas que você entende</li>
+        <li><svg><use href="#i-check"/></svg>Atendimento próximo em Belo Horizonte e região</li>
+      </ul>
+      <a href="#proposta" class="btn js-cta" data-reveal style="--d:.4s"><svg><use href="#i-wa"/></svg>Quero falar com o time</a>
+    </div>
+    <div class="marquee" data-reveal="right" aria-hidden="true">
+      <div class="mcol up"><div class="mtrack" id="colUp"></div></div>
+      <div class="mcol down"><div class="mtrack" id="colDown"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCO 2: VÍDEO -->
+<section class="video-sec pad" id="video">
+  <div class="blob" style="width:420px;height:420px;background:rgba(18,179,240,.18);right:-100px;top:60px" data-parallax="0.12"></div>
+  <div class="wrap" style="position:relative;z-index:1">
+    <div class="video" id="videoBox" data-reveal="left" data-video-src="" role="button" tabindex="0" aria-label="Reproduzir vídeo de apresentação">
+      <img class="poster" src="assets/vid-01.jpg" alt="Síndico profissional caminhando pela área comum de um condomínio em Belo Horizonte" width="1344" height="756" loading="lazy">
+      <span class="play"><svg><use href="#i-play"/></svg></span>
+    </div>
+    <div class="txt">
+      <span class="eyebrow-line" data-reveal></span>
+      <h2 data-reveal style="--d:.1s">Condomínio bem cuidado não acontece por acaso</h2>
+      <p data-reveal style="--d:.2s">É gente presente, rotina organizada e contas que fazem sentido. A Mais Síndicos cuida da parte pesada para síndicos, conselhos e moradores viverem com mais tranquilidade.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCO 3: DORES -->
+<section class="dores pad" id="dores">
+  <div class="wrap">
+    <div class="stat">
+      <div class="houses" id="houses" data-reveal="zoom" aria-hidden="true">
+        <svg class="on"><use href="#i-house"/></svg><svg><use href="#i-house"/></svg><svg><use href="#i-house"/></svg><svg><use href="#i-house"/></svg>
+      </div>
+      <div data-reveal style="--d:.15s">
+        <h2>Só <b>1 em cada 4</b> condomínios da região metropolitana de BH tem síndico profissional.</h2>
+        <span class="src">(Fonte: CMI/Secovi-MG)</span>
+      </div>
+    </div>
+    <p class="sub" data-reveal>Os outros 3 vivem situações como estas:</p>
+    <div class="cards3">
+      <article class="card" data-reveal style="--d:0s"><div class="ico"><svg><use href="#i-key"/></svg></div><p><strong>Síndico morador:</strong> boleto, obra, vizinho e assembleia nas horas vagas, com medo de errar.</p></article>
+      <article class="card" data-reveal style="--d:.12s"><div class="ico"><svg><use href="#i-team"/></svg></div><p><strong>Conselho:</strong> a administradora demora, troca de atendente e a prestação de contas não explica nada.</p></article>
+      <article class="card" data-reveal style="--d:.24s"><div class="ico"><svg><use href="#i-user"/></svg></div><p><strong>Condômino:</strong> a taxa sobe, ninguém explica e a demanda nunca anda.</p></article>
+    </div>
+    <div class="cta-row" data-reveal><a href="#proposta" class="btn js-cta"><svg><use href="#i-wa"/></svg>Quero conversar com o time</a></div>
+  </div>
+</section>
+
+<!-- BLOCO 4: SERVIÇO INTEGRADO -->
+<section class="servicos pad" id="servicos">
+  <div class="blob" style="width:500px;height:500px;background:rgba(31,111,214,.35);left:-160px;top:20%" data-parallax="-0.1"></div>
+  <div class="wrap center">
+    <h2 data-reveal>Síndico e administração com total confiança.</h2>
+    <div class="grid4">
+      <article class="scard" data-reveal style="--d:0s"><img class="photo" src="assets/serv-01.jpg" alt="Síndico profissional vistoriando a garagem de um condomínio com uma prancheta" width="1152" height="864" loading="lazy"><div class="body"><span class="num">01</span><h3>Síndico profissional:</h3><p>conduz a rotina, as vistorias e os fornecedores.</p></div></article>
+      <article class="scard" data-reveal style="--d:.1s"><img class="photo" src="assets/serv-02.jpg" alt="Profissional organizando documentos e boletos em um escritório iluminado" width="1152" height="864" loading="lazy"><div class="body"><span class="num">02</span><h3>Administração condominial:</h3><p>boletos, contas e documentos em ordem.</p></div></article>
+      <article class="scard" data-reveal style="--d:.2s"><img class="photo" src="assets/serv-03.jpg" alt="Consultor apresentando gráficos financeiros a dois conselheiros em uma sala de reunião" width="1152" height="864" loading="lazy"><div class="body"><span class="num">03</span><h3>Assessoria administrativa e financeira:</h3><p>decisões com informação.</p></div></article>
+      <article class="scard" data-reveal style="--d:.3s"><img class="photo" src="assets/serv-04.jpg" alt="Atendente com headset sorrindo durante um atendimento" width="1152" height="864" loading="lazy"><div class="body"><span class="num">04</span><h3>Cobrança:</h3><p>acompanhamento da inadimplência com firmeza e respeito.</p></div></article>
+    </div>
+    <div class="cta-row" data-reveal><a href="#proposta" class="btn js-cta"><svg><use href="#i-wa"/></svg>Quero conhecer o serviço completo</a></div>
+  </div>
+</section>
+
+<!-- BLOCO 5: TRANSPARÊNCIA -->
+<section class="transp pad" id="transparencia">
+  <div class="wrap center">
+    <div class="head"><span class="eyebrow-line" data-reveal></span><h2 data-reveal style="--d:.1s">Gestão que você acompanha de perto</h2></div>
+    <div class="cards3" style="text-align:left">
+      <article class="card" data-reveal style="--d:0s"><div class="ico"><svg><use href="#i-receipt"/></svg></div><p><strong>Contas explicadas:</strong> cada despesa com o seu destino, em linguagem simples.</p></article>
+      <article class="card" data-reveal style="--d:.12s"><div class="ico"><svg><use href="#i-bolt"/></svg></div><p><strong>Resposta rápida:</strong> meta de retorno em até 1 hora no horário comercial pelo WhatsApp. <span class="ph">[Confirmar prazo com o cliente]</span></p></article>
+      <article class="card" data-reveal style="--d:.24s"><div class="ico"><svg><use href="#i-track"/></svg></div><p><strong>Demanda acompanhada:</strong> você sabe em que pé está cada solicitação.</p></article>
+    </div>
+    <div class="cta-row" data-reveal><a href="#proposta" class="btn js-cta"><svg><use href="#i-wa"/></svg>Quero conhecer a gestão</a></div>
+  </div>
+</section>
+
+<!-- BLOCO 6: COMO FUNCIONA A TROCA -->
+<section class="passos pad" id="troca">
+  <div class="wrap center">
+    <h2 data-reveal>Trocar de administradora é mais simples do que parece</h2>
+    <div class="steps" id="steps">
+      <div class="prog"></div>
+      <div class="step" data-reveal style="--d:0s"><div class="n">1</div><div class="box"><img class="photo" src="assets/passo-01.jpg" alt="Síndico e conselheiros conversando em uma sala de reunião" width="1152" height="864" loading="lazy"><h3>Conversa com o conselho:</h3><p>você conta o que mais incomoda hoje.</p></div></div>
+      <div class="step" data-reveal style="--d:.2s"><div class="n">2</div><div class="box"><img class="photo" src="assets/passo-02.jpg" alt="Assembleia de condomínio com moradores ouvindo uma apresentação" width="1152" height="864" loading="lazy"><h3>Assembleia:</h3><p>levamos a proposta e o material de apoio.</p></div></div>
+      <div class="step" data-reveal style="--d:.4s"><div class="n">3</div><div class="box"><img class="photo" src="assets/passo-03.jpg" alt="Entrega organizada de documentos e contratos durante a transição de administradora" width="1152" height="864" loading="lazy"><h3>Transição conduzida:</h3><p>cuidamos de documentos, contas e contratos, sem o condomínio parar.</p></div></div>
+    </div>
+    <div class="cta-row" data-reveal><a href="#proposta" class="btn js-cta"><svg><use href="#i-wa"/></svg>Quero entender como seria no meu condomínio</a></div>
+  </div>
+</section>
+
+<!-- BLOCO 7: AUTORIDADE -->
+<section class="auth pad" id="autoridade">
+  <div class="blob" style="width:520px;height:520px;background:rgba(18,179,240,.16);right:-140px;top:-80px" data-parallax="0.1"></div>
+  <div class="wrap">
+    <div class="auth-grid">
+      <div>
+        <h2 data-reveal>Quem está por trás da Mais Síndicos</h2>
+        <div class="since" data-reveal style="--d:.1s"><img src="assets/logo.png" alt="Mais Síndicos" width="637" height="171"><p>Desde <span class="ph">[ano de fundação, confirmar com o cliente]</span> cuidando de condomínios em BH e região. <span class="ph">[Número real de condomínios atendidos, se houver].</span></p></div>
+        <div class="person" data-reveal style="--d:.2s">
+          <img class="avatar" src="assets/pessoa-01.jpg" alt="Responsável comercial da Mais Síndicos" width="150" height="150" loading="lazy">
+          <p>Sou o <span class="ph">[Nome]</span>, do time comercial. Meu compromisso é explicar tudo de forma clara e direta, do primeiro contato à assembleia e à transição.</p>
+        </div>
+      </div>
+      <div class="auth-photo" data-reveal="right"><div data-parallax="-0.06"><img class="team" src="assets/equipe-01.jpg" alt="Equipe da Mais Síndicos em frente a um condomínio em Belo Horizonte" width="895" height="1120" loading="lazy"></div></div>
+    </div>
+
+    <div class="result">
+      <h3 data-reveal>Esse é o resultado:</h3>
+      <div class="slider" data-reveal>
+        <div class="track" id="track">
+          <figure class="tcard"><div class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>"Experiência impecável com a empresa, as demandas e chamados feitos são atendidos no prazo hábil, facilidade em comunicação com todos os setores e com o diretor da empresa."</blockquote><cite><i>L</i>Luanne Oliveira</cite></figure>
+          <figure class="tcard"><div class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>"Tive minhas questões solucionadas em um tempo justo, fui bem atendida, ótimos atendentes por sinal! Eu recomendo!"</blockquote><cite><i>D</i>Dani Santos</cite></figure>
+          <figure class="tcard"><div class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>"São atenciosos, explicação clara sobre o condomínio, principalmente sobre inadimplência."</blockquote><cite><i>V</i>Vera Lúcia Alves de Rezende</cite></figure>
+          <figure class="tcard"><div class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>"Estou muito satisfeita com a atenção dos funcionários e comprometimento da empresa. Atendimento de excelência."</blockquote><cite><i>L</i>Lara Nacimento</cite></figure>
+          <figure class="tcard"><div class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>"O financeiro é excelente, super atende às expectativas."</blockquote><cite><i>L</i>Larissa Bianca</cite></figure>
+        </div>
+        <div class="arrows">
+          <button type="button" id="prev" aria-label="Anterior"><svg style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button>
+          <button type="button" id="next" aria-label="Próximo"><svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="cta-row" data-reveal><a href="#proposta" class="btn js-cta"><svg><use href="#i-wa"/></svg>Entrar em contato</a></div>
+  </div>
+</section>
+
+<!-- BLOCO 8: FORMULÁRIO + FAQ -->
+<section class="contato pad" id="proposta">
+  <div class="wrap contato-grid">
+    <form class="formcard" id="form" novalidate data-reveal="left">
+      <h2>Receba uma proposta sem compromisso</h2>
+      <div class="field"><label for="f-nome">Nome:</label><input type="text" id="f-nome" name="nome" autocomplete="name" required></div>
+      <div class="field"><label for="f-whats">WhatsApp:</label><input type="tel" id="f-whats" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(31) 9 0000-0000" required></div>
+      <div class="field"><label for="f-cond">Nome do condomínio:</label><input type="text" id="f-cond" name="condominio" required></div>
+      <div class="field"><label for="f-bairro">Bairro ou cidade:</label><input type="text" id="f-bairro" name="bairro" required></div>
+      <div class="field"><label for="f-un">Número de unidades (aproximado):</label><input type="number" id="f-un" name="unidades" min="1" inputmode="numeric" required></div>
+      <div class="field"><span class="legend">Você é:</span>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="perfil" value="Síndico morador" required><span>Síndico morador</span></label>
+          <label class="chip"><input type="radio" name="perfil" value="Conselheiro"><span>Conselheiro</span></label>
+          <label class="chip"><input type="radio" name="perfil" value="Condômino"><span>Condômino</span></label>
+          <label class="chip"><input type="radio" name="perfil" value="Construtora"><span>Construtora</span></label>
+        </div>
+      </div>
+      <p class="privacy"><svg><use href="#i-lock"/></svg>Respeitamos a sua privacidade. Seus dados são usados só para o nosso contato.</p>
+      <div class="btns">
+        <button type="submit" class="btn"><svg><use href="#i-wa"/></svg>Quero a minha proposta</button>
+        <span class="or">Ou:</span>
+        <a href="#" class="btn js-wa" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+      </div>
+    </form>
+    <div class="faq" data-reveal="right">
+      <h2>Sua dúvida pode estar aqui</h2>
+      <details open><summary>Síndico profissional é caro?<svg><use href="#i-chev"/></svg></summary><p>Cada proposta é feita sob medida. Vale colocar na conta o custo de uma gestão sem acompanhamento: multa trabalhista, obra mal contratada e inadimplência sem cobrança.</p></details>
+      <details><summary>Preciso aprovar em assembleia?<svg><use href="#i-chev"/></svg></summary><p>Sim, a decisão é coletiva. Apresentamos ao conselho e entregamos material de apoio.</p></details>
+      <details><summary>Já tenho administradora. O que muda?<svg><use href="#i-chev"/></svg></summary><p>Começamos perguntando o que poderia estar melhor. Depois mostramos como o serviço integrado complementa ou substitui o que você tem.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo.png" alt="Mais Síndicos – Síndicos Profissionais" width="637" height="171">
+    <p><svg><use href="#i-pin"/></svg>R. Contria, 1157 - Grajaú, Belo Horizonte - MG</p>
+  </div>
+</footer>
+
+<a href="#" class="fab js-wa" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+/* ===== CONFIG ===== */
+const WHATSAPP_NUMBER = "5531900000000"; // <- trocar pelo número comercial exclusivo (DDI+DDD+número)
+const WHATSAPP_MSG = "Olá! Vim pela página da Mais Síndicos e quero falar com o time.";
+
+/* ===== Placeholders de imagem (nome + descrição) ===== */
+const ICON = '<svg><use href="#i-img"/></svg>';
+function fillPh(el){
+  el.classList.add('img');
+  el.innerHTML = ICON + '<b>' + el.dataset.ph.split(' · ')[0] + '</b><small><strong>' + (el.dataset.ph.split(' · ')[1]||'') + '</strong><br>' + (el.dataset.desc||'') + '</small>';
+}
+document.querySelectorAll('[data-ph]').forEach(fillPh);
+
+/* ===== Hero marquee ===== */
+const tiles = {
+  up:[["IMG-01 · Fachada de condomínio","Fachada de condomínio residencial moderno em BH, céu azul, jardim cuidado.","r34"],
+      ["IMG-02 · Síndico em vistoria","Síndico profissional com prancheta vistoriando garagem e áreas comuns.","r11"],
+      ["IMG-03 · Assembleia","Assembleia de condomínio com moradores e conselho, apresentação em tela.","r45"],
+      ["IMG-04 · Portaria","Portaria elegante com porteiro e recepção bem iluminada.","r43"]],
+  down:[["IMG-05 · Prestação de contas","Notebook com relatório financeiro claro, mãos apontando gráficos, ambiente de escritório.","r45"],
+      ["IMG-06 · Áreas comuns","Piscina, playground ou salão de festas de condomínio, limpos e organizados.","r34"],
+      ["IMG-07 · Atendimento no WhatsApp","Atendente da equipe respondendo moradores pelo celular, sorrindo.","r11"],
+      ["IMG-08 · Equipe em campo","Equipe uniformizada conversando com zelador e fornecedores no condomínio.","r43"]]
+};
+function buildCol(id,arr){
+  const track=document.getElementById(id);
+  const html=arr.map(t=>'<div class="img '+t[2]+'" data-ph="'+t[0]+'" data-desc="'+t[1]+'"></div>').join('');
+  track.innerHTML=html+html; // duplicado p/ loop contínuo
+  track.querySelectorAll('[data-ph]').forEach(fillPh);
+}
+buildCol('colUp',tiles.up); buildCol('colDown',tiles.down);
+
+/* ===== WhatsApp / CTAs ===== */
+const waUrl = (msg)=>"https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg||WHATSAPP_MSG);
+document.querySelectorAll('.js-wa').forEach(a=>{a.href=waUrl();a.addEventListener('click',()=>{window.dataLayer=window.dataLayer||[];dataLayer.push({event:'whatsapp_click'})})});
+document.querySelectorAll('.js-cta').forEach(a=>a.addEventListener('click',()=>{window.dataLayer=window.dataLayer||[];dataLayer.push({event:'cta_click',cta_text:a.textContent.trim()})}));
+
+/* ===== Header ===== */
+const header=document.getElementById('header');
+
+/* ===== Reveal on scroll ===== */
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('[data-reveal]').forEach(el=>io.observe(el));
+const stepsEl=document.getElementById('steps');
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){stepsEl.classList.add('in');o.disconnect()}}),{threshold:.3}).observe(stepsEl);
+
+/* "1 em cada 4": casas acendem em sequência */
+const houses=document.getElementById('houses');
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){
+  const hs=[...houses.children];
+  hs.forEach((h,i)=>{ if(i>0) h.style.transform='translateY(8px) scale(.94)'; h.style.opacity=i?'.55':'1'; });
+  o.disconnect();
+}}),{threshold:.5}).observe(houses);
+
+/* ===== Parallax ===== */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const px=[...document.querySelectorAll('[data-parallax]')];
+let ticking=false;
+function onScroll(){
+  header.classList.toggle('solid',scrollY>40);
+  if(reduce) return;
+  const vh=innerHeight;
+  px.forEach(el=>{
+    const r=el.parentElement.getBoundingClientRect();
+    if(r.bottom<-200||r.top>vh+200) return;
+    const c=(r.top+r.height/2)-vh/2;
+    el.style.transform='translate3d(0,'+(c*parseFloat(el.dataset.parallax)*(innerWidth<700?.5:1)).toFixed(1)+'px,0)';
+  });
+  ticking=false;
+}
+addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(onScroll);ticking=true}},{passive:true});
+addEventListener('resize',onScroll); onScroll();
+
+/* ===== Vídeo ===== */
+const vb=document.getElementById('videoBox');
+function playVideo(){
+  const src=vb.dataset.videoSrc; if(!src) return;
+  vb.innerHTML = /youtube|vimeo/.test(src)
+    ? '<iframe src="'+src+(src.includes('?')?'&':'?')+'autoplay=1" allow="autoplay; fullscreen" allowfullscreen></iframe>'
+    : '<video src="'+src+'" controls autoplay playsinline></video>';
+}
+vb.addEventListener('click',playVideo);
+vb.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();playVideo()}});
+
+/* ===== Slider depoimentos ===== */
+const track=document.getElementById('track');
+const step=()=>track.querySelector('.tcard').offsetWidth+parseFloat(getComputedStyle(track).columnGap||16);
+document.getElementById('next').onclick=()=>{ track.scrollLeft+step()>=track.scrollWidth-track.clientWidth-4 ? track.scrollTo({left:0,behavior:'smooth'}) : track.scrollBy({left:step(),behavior:'smooth'}) };
+document.getElementById('prev').onclick=()=>{ track.scrollLeft<=4 ? track.scrollTo({left:track.scrollWidth,behavior:'smooth'}) : track.scrollBy({left:-step(),behavior:'smooth'}) };
+
+/* ===== FAQ: um aberto por vez ===== */
+const dets=[...document.querySelectorAll('details')];
+dets.forEach(d=>d.addEventListener('toggle',()=>{ if(d.open) dets.forEach(o=>{if(o!==d)o.open=false}) }));
+
+/* ===== Formulário ===== */
+const form=document.getElementById('form');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  let ok=true;
+  form.querySelectorAll('.field').forEach(f=>{
+    const i=f.querySelector('input[type=text],input[type=tel],input[type=number]');
+    if(i){const bad=!i.value.trim()||(i.type==='tel'&&i.value.replace(/\D/g,'').length<10);f.classList.toggle('err',bad);if(bad)ok=false}
+  });
+  const perfil=form.querySelector('input[name=perfil]:checked');
+  if(!perfil) ok=false;
+  if(!ok){ (form.querySelector('.err input')||form.querySelector('.chips')).scrollIntoView({behavior:'smooth',block:'center'}); return; }
+  const d=Object.fromEntries(new FormData(form));
+  window.dataLayer=window.dataLayer||[]; dataLayer.push({event:'generate_lead',perfil:d.perfil});
+  // TODO: enviar também para CRM/webhook, se houver.
+  const msg='Olá! Quero receber uma proposta.\nNome: '+d.nome+'\nWhatsApp: '+d.whatsapp+'\nCondomínio: '+d.condominio+'\nBairro/cidade: '+d.bairro+'\nUnidades: '+d.unidades+'\nPerfil: '+d.perfil;
+  window.open(waUrl(msg),'_blank','noopener');
+});
+</script>
+</body>
+</html>
