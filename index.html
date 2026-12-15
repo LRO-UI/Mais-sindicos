@@ -21,8 +21,11 @@
 html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
 body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img,svg{display:block;max-width:100%}
-h1,h2,h3,h4,summary,.btn,.chip span{text-wrap:balance}
-p,li,blockquote,label,small{text-wrap:pretty}
+/* texto corrido: pretty (herdado por tudo); títulos e textos curtos: balance */
+body{text-wrap:pretty}
+h1,h2,h3,h4,h5,h6,summary,.btn,.chip span,cite,.legend,.num,.tag,.sub{text-wrap:balance}
+p,li,blockquote,label,small,figcaption,span{text-wrap:pretty}
+h1 span,h2 span,h3 span,.btn span,summary span,.tag span{text-wrap:inherit}
 .wrap{width:min(var(--wrap),100% - 36px);margin-inline:auto}
 section{position:relative;overflow-x:clip}
 h1{font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.12;font-weight:600;letter-spacing:-.02em}
@@ -210,7 +213,7 @@ section.dores{padding-top:36px}
 .chip:hover span{border-color:var(--blue)}
 .privacy{font-size:.84rem;color:var(--muted);margin:6px 0 24px;display:flex;gap:8px;align-items:flex-start}
 .privacy svg{width:16px;height:16px;flex:none;margin-top:4px;color:var(--olive)}
-.btns{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+.btns{display:flex;flex-direction:column;align-items:center;gap:14px}
 .btns .or{color:var(--muted);font-weight:500;text-align:center}
 .faq h2{margin-bottom:24px}
 details{background:#fff;border:1px solid var(--line);border-radius:18px;margin-bottom:14px;overflow:hidden;transition:box-shadow .3s,border-color .3s}
@@ -260,7 +263,6 @@ footer svg{width:20px;height:20px;color:var(--cyan)}
   .tcard{flex-basis:calc((100% - 16px)/2);padding:32px 28px}
   .track{gap:16px}
   .formcard{padding:44px 40px;border-radius:28px}
-  .btns{flex-direction:row;flex-wrap:wrap;align-items:center}
   summary{padding:22px 26px;font-size:1.05rem}details p{padding:0 26px 24px}
   footer .wrap{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center}
   footer{padding:56px 0}
@@ -363,7 +365,6 @@ footer svg{width:20px;height:20px;color:var(--cyan)}
       </div>
       <div data-reveal style="--d:.15s">
         <h2>Só <b>1 em cada 4</b> condomínios da região metropolitana de BH tem síndico profissional.</h2>
-        <span class="src">(Fonte: CMI/Secovi-MG)</span>
       </div>
     </div>
     <p class="sub" data-reveal>Os outros 3 vivem situações como estas:</p>
